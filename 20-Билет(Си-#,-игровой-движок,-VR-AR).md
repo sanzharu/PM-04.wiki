@@ -34,6 +34,7 @@ SteamVR (для HTC Vive, Valve Index)
 1. Включите репозиторий multiverse (для Ubuntu):
 
 `sudo add-apt-repository multiverse`
+
 `sudo apt update`
 
 `wget https://steamcdn-a.akamaihd.net/client/installer/steam.deb`
@@ -41,6 +42,7 @@ SteamVR (для HTC Vive, Valve Index)
 `sudo apt --fix-broken install`
 
 OpenXR (для совместимости VR)
+
 `sudo apt install libopenxr-dev`
 
 Запустите Steam, установите SteamVR через библиотеку.
@@ -48,7 +50,9 @@ OpenXR (для совместимости VR)
 ALVR (для Oculus Quest через Wi-Fi)
 
 `sudo apt install -y flatpak`
+
 `flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
+
 `flatpak install flathub org.alvr.ALVR`
 
 ## 4. Инструменты для 3D-графики
@@ -61,14 +65,17 @@ ALVR (для Oculus Quest через Wi-Fi)
 Firewall (UFW)
 
 `sudo apt install ufw`
+
 `sudo ufw enable`
 
 ## 6. Обновление системы и установка зависимостей
 
 `sudo apt update && sudo apt upgrade -y`
+
 `sudo apt install -y git cmake build-essential libgl1-mesa-dev libx11-dev vulkan-tools libvulkan-dev libssl-dev`
 
 ## 7. Установка последних версий игровых движков
+
 `sudo apt install godot3`
 
 ## 8. Установка SDK для AR/VR устройств
@@ -77,7 +84,7 @@ SteamVR (HTC Vive, Valve Index)
 
 `sudo apt install steam`
 
-## 8. Драйверы для видеокарт и VR
+## 9. Драйверы для видеокарт и VR
 
 Драйверы USB для VR-шлемов
 
