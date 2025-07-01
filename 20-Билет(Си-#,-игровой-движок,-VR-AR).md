@@ -31,7 +31,14 @@ Unreal Engine (требует компиляции из исходников)
 ## 3. SDK для AR/VR устройств
 SteamVR (для HTC Vive, Valve Index)
 
-`sudo apt install -y steam`
+1. Включите репозиторий multiverse (для Ubuntu):
+
+`sudo add-apt-repository multiverse`
+`sudo apt update`
+
+`wget https://steamcdn-a.akamaihd.net/client/installer/steam.deb`
+`sudo dpkg -i steam.deb`
+`sudo apt --fix-broken install`
 
 OpenXR (для совместимости VR)
 `sudo apt install libopenxr-dev`
