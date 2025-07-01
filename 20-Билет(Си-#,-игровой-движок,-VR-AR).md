@@ -41,11 +41,15 @@ SteamVR (для HTC Vive, Valve Index)
 `sudo dpkg -i steam.deb`
 `sudo apt --fix-broken install`
 
-OpenXR (для совместимости VR)
+OpenVR/OpenXR (для нативной разработки): 
 
-`sudo apt install libopenxr-dev`
+   `sudo apt install -y libopenxr-dev libvulkan-dev `
 
 Запустите Steam, установите SteamVR через библиотеку.
+
+Vulkan (для графики): 
+
+`sudo apt install -y vulkan-sdk `
 
 ALVR (для Oculus Quest через Wi-Fi)
 
@@ -89,3 +93,27 @@ SteamVR (HTC Vive, Valve Index)
 Драйверы USB для VR-шлемов
 
 `sudo apt install udev libusb-1.0-0-dev`
+
+
+Добавьте правила для HTC Vive:
+
+`sudo nano /etc/udev/rules.d/60-vr.rules`
+
+Вставить:
+# HTC Vive
+SUBSYSTEM=="usb", ATTR{idVendor}=="0bb4", MODE="0666"
+SUBSYSTEM=="usb", ATTR{idVendor}=="28de", MODE="0666"
+
+Перезагрузка:
+`sudo udevadm control --reload-rules`
+
+## 5. Программы для анализа пользовательского опыта
+
+OBS Studio (запись сессий)
+
+
+`sudo apt install obs-studio`
+
+Wireshark (анализ сетевого трафика)
+
+`sudo apt install wireshark`
